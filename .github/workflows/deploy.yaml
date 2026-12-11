@@ -64,8 +64,8 @@ jobs:
       - name: Build OpenFront
         working-directory: source
         env:
-          PAGES_BASE_PATH: /vigilant-computing-machine/
-          CDN_BASE: https://fiwe2.github.io/vigilant-computing-machine
+          PAGES_BASE_PATH: /bookish-computing-machine/
+          CDN_BASE: https://fiwe2.github.io/bookish-computing-machine
           GIT_COMMIT: ${{ vars.OPENFRONT_GIT_COMMIT || 'DEV' }}
         run: npm run build-prod
 
@@ -80,7 +80,7 @@ jobs:
           NUM_WORKERS: "1"
           GIT_COMMIT: ${{ vars.OPENFRONT_GIT_COMMIT || 'DEV' }}
           TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
-          CDN_BASE: https://fiwe2.github.io/vigilant-computing-machine
+          CDN_BASE: https://fiwe2.github.io/bookish-computing-machine
         shell: bash
         run: |
           set -euo pipefail
